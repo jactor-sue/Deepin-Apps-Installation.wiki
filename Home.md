@@ -1,1 +1,0 @@
-This is home page of Deepin-Apps-Installation
